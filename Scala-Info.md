@@ -178,6 +178,10 @@ try {
   remoteCalculatorService.close()
 }
 
+列表 List
+val numbers = List(1,2,3,34)
+
+
 ```
 
 
