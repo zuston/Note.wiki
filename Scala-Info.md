@@ -183,5 +183,11 @@ val numbers = List(1,2,3,34)
 
 
 ```
+## scala细节
+
+```
+val name = "zuston"
+throw new SparkException(s"hello world,hello $name")
+```
 
 
