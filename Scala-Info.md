@@ -190,4 +190,13 @@ val name = "zuston"
 throw new SparkException(s"hello world,hello $name")
 ```
 
+此种写法只针对于无参数无 return  
+```
+val f : () => Unit = () => {println("hello world")}
+等同于
+val f : Function0[Unit] = () => {println("hello zuston")}
+等同于
+val f = () => {println("hello shacha")}
+```
+
 
