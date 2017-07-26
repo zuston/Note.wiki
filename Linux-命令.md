@@ -30,3 +30,6 @@ zuston
 -r  以相反顺序
 -k  指定需要排序的栏位
 -t  指定栏位的分隔符为冒号  
+
+# 根据进程名 kill
+`ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs kill `
