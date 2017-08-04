@@ -12,7 +12,7 @@ bbb 2
 aaa 3  
 shacha 3  
 
-`cat test.txt | awk '{a[$1]+=$2}END{for(i in a)print i,a[i]}'`
+`cat test.txt | awk '{a[$1]+=$2}END{for(i in a)print i,a[i]}'`  
 
 _**test.txt**_  
 aaa   
@@ -32,5 +32,5 @@ zuston
 -t  指定栏位的分隔符为冒号  
 
 # 根据进程名 kill
-`ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs kill `
+`ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs kill `  
 `ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs -I {} kill {} `
