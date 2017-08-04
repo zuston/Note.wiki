@@ -33,3 +33,4 @@ zuston
 
 # 根据进程名 kill
 `ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs kill `
+`ps -ef | grep materialSpringBoot | grep -v grep | awk '{print $2}' | xargs -I {} kill {} `
