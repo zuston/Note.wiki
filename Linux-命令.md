@@ -39,3 +39,14 @@ zuston
 # sed
 替换每一行加尾部  
 `cat a.txt | sed 's/^.*$/& hello/g' > b.txt` 
+
+
+# grep 
+`echo hello 192.168.1.1 | grep -E -o "([1-9]+\.)"`  
+输出 : 192.168.1.1  
+
+***
+
+`grep -v grep`  
+不选择 grep  
+
