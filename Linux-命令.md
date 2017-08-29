@@ -50,3 +50,14 @@ zuston
 `grep -v grep`  
 不选择 grep  
 
+# 显示端口号
+`lsof -i | grep 8080`  
+`netstat -apn | grep 6999`
+
+# java 中找出 cpu 占用过大的线程
+1. `top` 按 cpu 占用率排序  
+2. `top -Hp pid` 找出 pid 进程下的线程为 tid  
+3. `printf "%x\n" tid` 转换为 16 进制 ttid   
+4. `jstack ttid`
+ 
+
