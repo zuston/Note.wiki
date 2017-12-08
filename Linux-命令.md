@@ -22,6 +22,16 @@ shacha
 zuston  
 
 `awk '{a[$0]+=1}END{for(i in a)print i,a[i]}'`
+
+_**统计**_  
+Scheduler-1138 302112603 18546841 1512680934775 stdout 33 已更新,当前count为41  
+Scheduler-1138 302112603 18546841 1512680934775 stdout 33 已更新,当前count为414  
+Scheduler-1138  302112603       18546841        1512680934775   stdout  33 已更新,当前count为41  
+### 最后一个城市出现的次数
+`awk '{match($7,/([0-9]+)/);value=substr($7,RSTART, RLENGTH);a[$6]=value;}END{for(i in a)print i,a[i]}'`
+### 城市中出现最多的次数
+`awk '{match($7,/([0-9]+)/);value=substr($7,RSTART, RLENGTH);if(a[$6]<value){a[$6]=value}}END{for(i in a)print i,a[i]}'`
+
   
 # sort
 `sort -nrk 2 -t: test.txt`  
